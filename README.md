@@ -1,4 +1,11 @@
-# AppFunctions Samples
+<p align="center">
+  <img src=".github/banner.svg" alt="APP FUNCTIONS" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-AppFunctions-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="" /> <img src="https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="" />
+</p>
+
 
 This repository contains Android sample code demonstrating the usage of [AppFunctions](https://developer.android.com/ai/appfunctions) to provide application functionality to system services and agents.
 
