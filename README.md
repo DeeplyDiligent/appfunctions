@@ -6,8 +6,30 @@
   <img src="https://img.shields.io/badge/Android-AppFunctions-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="" /> <img src="https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="" />
 </p>
 
+## Overview
 
-This repository contains Android sample code demonstrating the usage of [AppFunctions](https://developer.android.com/ai/appfunctions) to provide application functionality to system services and agents.
+Android sample repository demonstrating the [AppFunctions](https://developer.android.com/ai/appfunctions) API with a Jetpack Compose chat application and a companion testing agent.
+
+## Features
+
+- **ChatApp** sample showing how an Android app exposes core actions to the on-device intelligence system.
+- Built with Jetpack Compose and Hilt dependency injection.
+- Companion `agent/` project for exercising and verifying exposed AppFunctions.
+
+## Getting Started
+
+```bash
+# Open ChatApp/ or agent/ in Android Studio, or build via Gradle:
+cd ChatApp && ./gradlew assembleDebug
+```
+
+## Project Layout
+
+- `ChatApp/` — Jetpack Compose + Hilt Android AppFunctions provider sample
+- `agent/` — Testing agent project for invoking AppFunctions
+- `CONTRIBUTING.md` & `LICENSE` — Contribution guidelines and license
+
+---
 
 ## Projects
 
